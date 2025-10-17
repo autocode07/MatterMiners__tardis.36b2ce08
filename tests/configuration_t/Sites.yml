@@ -1,0 +1,8 @@
+Sites:
+  - name: EXOSCALE
+    adapter: CloudStack
+
+EXOSCALE:
+  MachineTypeConfiguration:
+    Micro:
+      user_data: tests/data/exoscale.ini
