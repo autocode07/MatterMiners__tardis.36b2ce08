@@ -97,8 +97,12 @@ class Drone(Pool):
                 return
             await asyncio.sleep(60)
 
-    def register_plugins(self, observer: Union[List[Plugin], Plugin]) -> None:
-        self._plugins.append(observer)
+    def register_plugins(self, observer: Union[List[Plugin], Plugin]) ->None:
+        """TODO: Implement this function"""
+        if isinstance(observer, list):
+            self._plugins.extend(observer)
+        else:
+            self._plugins.append(observer)
 
     def remove_plugins(self, observer: Union[List[Plugin], Plugin]) -> None:
         self._plugins.remove(observer)
